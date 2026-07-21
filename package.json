@@ -1,0 +1,43 @@
+{
+  "name": "@xstate-financial/pipeline",
+  "version": "1.0.0",
+  "description": "XState Financial Approval Pipeline - Formal verification for banking compliance",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "model-check": "tsx src/verification/model-checker.ts",
+    "demo": "tsx src/demo.ts"
+  },
+  "keywords": [
+    "xstate",
+    "state-machine",
+    "financial",
+    "compliance",
+    "formal-verification",
+    "banking"
+  ],
+  "author": "Financial Pipeline Architecture",
+  "license": "MIT",
+  "dependencies": {
+    "xstate": "^5.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "vitest": "^2.1.0",
+    "@vitest/coverage-v8": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
